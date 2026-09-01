@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -25,7 +25,7 @@
         <div class="container">
             <a class="navbar-brand serif d-flex align-items-center" href="index.html"
                 style="font-size: 22px; font-weight: 500; color: var(--primary);">
-                <img src="assets/images/favicon.svg" width="28" height="28" alt="Logo" class="me-2">The Assemblers.
+                <div class="d-inline-flex align-items-center gap-2"><img src="assets/images/favicon.svg" width="32" height="32" alt="Logo" class="shadow-sm" style="border-radius: 8px;"><span style="font-weight: 700; letter-spacing: -0.5px; font-size: 22px; margin-bottom: 0;">The Assemblers.</span></div>
             </a>
 
             <button class="navbar-toggler border-0" type="button" id="mobile-menu-btn" aria-expanded="false"
@@ -65,7 +65,7 @@
         <!-- SECTION 01: HERO (Split Screen) -->
         <section class="hero-split d-flex flex-wrap h-100 hero-bg" style="min-height: calc(100vh - 80px);">
             <!-- Left Content -->
-            <div class="col-12 col-lg-5 d-flex align-items-center bg-white p-5 animate-reveal text-center text-lg-start"
+            <div class="col-12 col-lg-5 d-flex align-items-center bg-white p-4 p-md-5 p-lg-5 py-lg-5 animate-reveal text-center text-lg-start"
                 style="z-index: 2;">
                 <div class="w-100" style="max-width: 500px; margin: 0 auto;">
                     <span class="text-uppercase fw-bold mb-4 d-block"
@@ -79,10 +79,10 @@
             </div>
 
             <!-- Right Image -->
-            <div class="col-12 col-lg-7 position-relative animate-reveal"
-                style="min-height: 50vh; transition-delay: 0.2s;">
+            <div class="col-12 col-lg-7 p-4 p-md-5 position-relative animate-reveal d-flex align-items-center"
+                style="min-height: 50vh; transition-delay: 0.2s; background-color: var(--background-light);">
                 <img src="assets/images/home2-hero.jpg" alt="Large finished room"
-                    class="w-100 h-100 object-fit-cover position-absolute top-0 start-0">
+                    class="w-100 h-100 object-fit-cover rounded shadow" style="max-height: 80vh;">
 
                 <!-- Floating Labels -->
                 <div class="position-absolute d-none d-md-flex flex-column gap-3" style="right: 40px; bottom: 40px;">
@@ -173,43 +173,45 @@
                     <h2 class="serif">Installation Collection.</h2>
                 </div>
 
-                <div class="row border-top border-bottom" style="border-color: var(--border) !important;">
-                    <div class="col-md-4 py-5 border-end animate-reveal"
-                        style="border-color: var(--border) !important;">
-                        <div class="pe-4">
-                            <span class="text-muted small fw-bold mb-3 d-block" style="letter-spacing: 2px;">01.
-                                ASSEMBLY</span>
-                            <ul class="list-unstyled mb-0" style="font-size: 20px; line-height: 2;">
-                                <li><a href="#" class="text-dark text-decoration-none hover-primary">Beds</a></li>
-                                <li><a href="#" class="text-dark text-decoration-none hover-primary">Tables</a></li>
-                                <li><a href="#" class="text-dark text-decoration-none hover-primary">Desks</a></li>
-                                <li><a href="#" class="text-dark text-decoration-none hover-primary">Wardrobes</a></li>
+                <div class="row g-4">
+                    <div class="col-md-4 animate-reveal">
+                        <div class="card h-100 border-0 shadow-sm service-card p-4" style="background-color: var(--card-bg); border-radius: var(--radius-md) !important; transition: transform var(--transition-normal), box-shadow var(--transition-normal);">
+                            <div class="mb-4">
+                                <span class="d-inline-flex align-items-center justify-content-center bg-light rounded-circle text-primary fw-bold" style="width: 48px; height: 48px; font-size: 18px;">01</span>
+                            </div>
+                            <h3 class="h5 fw-bold mb-3">ASSEMBLY</h3>
+                            <ul class="list-unstyled mb-0" style="font-size: 16px; line-height: 2.2;">
+                                <li><i class="ri-arrow-right-s-line text-primary me-2"></i><a href="#" class="text-dark text-decoration-none hover-primary">Beds</a></li>
+                                <li><i class="ri-arrow-right-s-line text-primary me-2"></i><a href="#" class="text-dark text-decoration-none hover-primary">Tables</a></li>
+                                <li><i class="ri-arrow-right-s-line text-primary me-2"></i><a href="#" class="text-dark text-decoration-none hover-primary">Desks</a></li>
+                                <li><i class="ri-arrow-right-s-line text-primary me-2"></i><a href="#" class="text-dark text-decoration-none hover-primary">Wardrobes</a></li>
                             </ul>
                         </div>
                     </div>
-                    <div class="col-md-4 py-5 border-end animate-reveal"
-                        style="transition-delay: 0.1s; border-color: var(--border) !important;">
-                        <div class="px-md-4">
-                            <span class="text-muted small fw-bold mb-3 d-block" style="letter-spacing: 2px;">02.
-                                MOUNTING</span>
-                            <ul class="list-unstyled mb-0" style="font-size: 20px; line-height: 2;">
-                                <li><a href="#" class="text-dark text-decoration-none hover-primary">TVs</a></li>
-                                <li><a href="#" class="text-dark text-decoration-none hover-primary">Shelves</a></li>
-                                <li><a href="#" class="text-dark text-decoration-none hover-primary">Mirrors</a></li>
-                                <li><a href="#" class="text-dark text-decoration-none hover-primary">Wall Units</a></li>
+                    <div class="col-md-4 animate-reveal" style="transition-delay: 0.1s;">
+                        <div class="card h-100 border-0 shadow-sm service-card p-4" style="background-color: var(--card-bg); border-radius: var(--radius-md) !important; transition: transform var(--transition-normal), box-shadow var(--transition-normal);">
+                            <div class="mb-4">
+                                <span class="d-inline-flex align-items-center justify-content-center bg-light rounded-circle text-primary fw-bold" style="width: 48px; height: 48px; font-size: 18px;">02</span>
+                            </div>
+                            <h3 class="h5 fw-bold mb-3">MOUNTING</h3>
+                            <ul class="list-unstyled mb-0" style="font-size: 16px; line-height: 2.2;">
+                                <li><i class="ri-arrow-right-s-line text-primary me-2"></i><a href="#" class="text-dark text-decoration-none hover-primary">TVs</a></li>
+                                <li><i class="ri-arrow-right-s-line text-primary me-2"></i><a href="#" class="text-dark text-decoration-none hover-primary">Shelves</a></li>
+                                <li><i class="ri-arrow-right-s-line text-primary me-2"></i><a href="#" class="text-dark text-decoration-none hover-primary">Mirrors</a></li>
+                                <li><i class="ri-arrow-right-s-line text-primary me-2"></i><a href="#" class="text-dark text-decoration-none hover-primary">Wall Units</a></li>
                             </ul>
                         </div>
                     </div>
-                    <div class="col-md-4 py-5 animate-reveal" style="transition-delay: 0.2s;">
-                        <div class="ps-md-4">
-                            <span class="text-muted small fw-bold mb-3 d-block" style="letter-spacing: 2px;">03.
-                                FITTING</span>
-                            <ul class="list-unstyled mb-0" style="font-size: 20px; line-height: 2;">
-                                <li><a href="#" class="text-dark text-decoration-none hover-primary">Modular
-                                        Kitchens</a></li>
-                                <li><a href="#" class="text-dark text-decoration-none hover-primary">Cabinets</a></li>
-                                <li><a href="#" class="text-dark text-decoration-none hover-primary">Storage Systems</a>
-                                </li>
+                    <div class="col-md-4 animate-reveal" style="transition-delay: 0.2s;">
+                        <div class="card h-100 border-0 shadow-sm service-card p-4" style="background-color: var(--card-bg); border-radius: var(--radius-md) !important; transition: transform var(--transition-normal), box-shadow var(--transition-normal);">
+                            <div class="mb-4">
+                                <span class="d-inline-flex align-items-center justify-content-center bg-light rounded-circle text-primary fw-bold" style="width: 48px; height: 48px; font-size: 18px;">03</span>
+                            </div>
+                            <h3 class="h5 fw-bold mb-3">FITTING</h3>
+                            <ul class="list-unstyled mb-0" style="font-size: 16px; line-height: 2.2;">
+                                <li><i class="ri-arrow-right-s-line text-primary me-2"></i><a href="#" class="text-dark text-decoration-none hover-primary">Modular Kitchens</a></li>
+                                <li><i class="ri-arrow-right-s-line text-primary me-2"></i><a href="#" class="text-dark text-decoration-none hover-primary">Cabinets</a></li>
+                                <li><i class="ri-arrow-right-s-line text-primary me-2"></i><a href="#" class="text-dark text-decoration-none hover-primary">Storage Systems</a></li>
                             </ul>
                         </div>
                     </div>
@@ -301,7 +303,7 @@
                 <div class="col-lg-4 mb-4 mb-lg-0">
 
                     <div class="d-flex align-items-center mb-3">
-                        <img src="assets/images/favicon.svg" width="32" height="32" alt="Logo" class="me-2">
+                        <img src="assets/images/favicon.svg" width="36" height="36" alt="Logo" class="me-2 shadow-sm" style="border-radius: 8px;">
                         <h3 class="serif mb-0" style="font-size: 22px;">The Assemblers.</h3>
                     </div>
                     <p class="footer-text small mb-4" style="max-width: 300px;">Professional furniture assembly and
@@ -377,3 +379,4 @@
 </body>
 
 </html>
+

@@ -1,1 +1,22 @@
-<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='#8B6245'><path d='M3 21V19C3 18.4477 3.44772 18 4 18H20C20.5523 18 21 18.4477 21 19V21H23V23H1V21H3ZM5 14H19C19.5523 14 20 14.4477 20 15V17H4V15C4 14.4477 4.44772 14 5 14ZM4.5 12H19.5C20.3284 12 21 11.3284 21 10.5V5C21 4.44772 20.5523 4 20 4H18V2H16V4H8V2H6V4H4C3.44772 4 3 4.44772 3 5V10.5C3 11.3284 3.67157 12 4.5 12Z'/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+    <!-- Background Gradient -->
+    <defs>
+        <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#1A1A1A"/>
+            <stop offset="100%" stop-color="#333333"/>
+        </linearGradient>
+        <linearGradient id="iconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#FFFFFF"/>
+            <stop offset="100%" stop-color="#E0E0E0"/>
+        </linearGradient>
+    </defs>
+    
+    <rect width="100" height="100" rx="20" fill="url(#bgGrad)"/>
+    
+    <!-- Stylized 'A' Icon -->
+    <path d="M 50 20 L 20 80 L 35 80 L 42 60 L 58 60 L 65 80 L 80 80 Z M 46 48 L 50 35 L 54 48 Z" fill="url(#iconGrad)"/>
+    
+    <!-- Tool element (Wrench) overlapping -->
+    <path d="M 65 35 L 75 25 A 5 5 0 0 1 85 35 L 75 45 Z" fill="#D4AF37"/>
+    <path d="M 68 38 L 40 66 L 34 60 L 62 32 Z" fill="#C0C0C0"/>
+</svg>
